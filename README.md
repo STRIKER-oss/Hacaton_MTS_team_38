@@ -77,4 +77,5 @@ Precision 0.552, recall 0.240 (conf 0.001). Найденные дефекты л
 ## Материалы
 
 - Презентация: `presentation.pdf`
-- Видеовыступление (5–7 мин): [ссылка]
+- Видеовыступление (5–7 мин): https://disk.yandex.ru/d/VJnVLnjOjORx9A
+- 
