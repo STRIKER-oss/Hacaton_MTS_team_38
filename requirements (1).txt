@@ -1,0 +1,14 @@
+ultralytics==8.4.239
+torch==2.14.1
+torchvision
+transformers
+accelerate
+albumentations
+scikit-learn
+seaborn
+gradio
+opencv-python
+pandas
+numpy
+pyyaml
+tqdm
